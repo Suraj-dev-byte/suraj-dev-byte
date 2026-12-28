@@ -57,13 +57,13 @@ I'm a **Frontend Developer** focused on JavaScript and building interactive web 
 
 ---
 
-## 🚧 Currently Building
+## 🚀 Currently Building
 
-### 🛒 OwnMart
+### 📋 TaskFlow
 
-A JavaScript-based grocery shopping website where I'm practicing:
+A Jira-inspired task and project management application built with HTML, Tailwind CSS, and Vanilla JavaScript. I'm practicing:
 
-**API Integration** • **Dynamic Rendering** • **DOM Manipulation** • **Search & Filtering** • **Cart Management** • **LocalStorage** • **Responsive UI**
+**Task Management** • **CRUD Operations** • **DOM Manipulation** • **Dynamic Rendering** • **ES Modules** • **Component-Based Architecture** • **Responsive UI** • **LocalStorage**
 
 **Built with:**
 
@@ -73,7 +73,7 @@ A JavaScript-based grocery shopping website where I'm practicing:
 * `JavaScript`
 
 
-[![View Project](https://img.shields.io/badge/🛒%20View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suraj-dev-byte/grocery-store)
+[![View Project](https://img.shields.io/badge/📋%20View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suraj-dev-byte/Taskflow)
 
 ---
 
